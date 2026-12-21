@@ -1,6 +1,7 @@
 {{
   config(
-    materialized='table'
+    materialized='table',
+    event_time='created_at'
   )
 }}
 WITH src_listings AS (
