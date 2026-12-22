@@ -1,4 +1,7 @@
 def model(dbt, session):
+    dbt.config(
+        enabled=False # We are adding this line in the Model Lifecycle / Disabling Models section
+    )
     listings = dbt.ref("dim_listings_cleansed")
 
     return (
