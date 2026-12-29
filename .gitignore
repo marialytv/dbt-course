@@ -5,6 +5,7 @@ logs/
 airbnb/package-lock.yml
 airbnb/dbt_packages/
 airbnb/dbt_internal_packages/
+
 .env
 
 .vscode
@@ -14,3 +15,17 @@ airbnb/dbt_internal_packages/
 
 set-env.sh
 set-env.ps1
+
+# --- Dagster Local State & Storage ---
+.dagster/
+dagster_home/
+dagit_run_logs/
+.tmp_dagster_home_*/
+history.db
+schedules/
+storage/
+
+# --- Dagster Components & State (Optional) ---
+# Ignore local component state cache unless baking into a Docker image
+.local_defs_state/
+.dg/
